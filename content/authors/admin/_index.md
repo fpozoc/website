@@ -81,7 +81,7 @@ user_groups:
 - Visitors
 ---
 
-As Chief Operating Officer (COO) at [Spika Tech](https://www.spikatech.com/en/home-english/), Fernando Pozo focuses on integrating advanced technology with healthcare solutions. 
+As Chief Operating Officer (COO) at [Spika Tech](https://www.spikatech.com), Fernando Pozo focuses on integrating advanced technology with healthcare solutions. 
 
 With a robust background in Bioinformatics and Machine Learning, Fernando obtained his PhD from [CNIO](https://www.cnio.es), where he effectively combined technology and healthcare. During this time, he was one of the members of the [GENCODE](https://www.gencodegenes.org) project, a reference annotation of the human and mouse genomes.
 
