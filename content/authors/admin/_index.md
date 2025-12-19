@@ -81,16 +81,13 @@ user_groups:
 - Visitors
 ---
 
-As Chief Operating Officer (COO) at [Spika Tech](https://www.spikatech.com), Fernando Pozo focuses on integrating advanced technology with healthcare solutions. 
+If you are looking for a summary of my professional journey beyond the links on the left (LinkedIn, Google Scholar or GitHub, maybe), here are the highlights:
 
-With a robust background in Bioinformatics and Machine Learning, Fernando obtained his PhD from [CNIO](https://www.cnio.es), where he effectively combined technology and healthcare. During this time, he was one of the members of the [GENCODE](https://www.gencodegenes.org) project, a reference annotation of the human and mouse genomes.
-
-Previously, Fernando lectured on Machine Learning in Healthcare at the Carlos III University of Madrid, Complutense University of Madrid, and Francisco de Vitoria University, highlighting bioinformatics and AI applications in clinical fields. 
-
-Fernando is a proud [University Pompeu Fabra](https://www.upf.edu/en/) alumni, where he created a strong entrepreneurial spirit and honed leadership skills, now vital in his current operational strategies and team leadership. 
-
-Additionally, Fernando has worked as consultant for health and tech companies, including Kantar Health, Atrys Health, and Lifebit, and non-profit AI organizations like START. This work illustrates his commitment to enhancing intersections between technology, healthcare, and bioinformatics.
-
-Following this presentation, for further details regarding academic qualifications and professional experience, his CV is available [here](https://docs.google.com/document/d/1_BA-e6hHv2HUai0RfcpoRBEwgSBe9J1aMlkQ02DAeAs/edit#heading=h.oneag8biugxe).
+- Since 2018, I have been contributing to the annotation of the human genome in collaboration with institutions like MIT, Stanford University, King's College or Yale University. My AI model for predicting functional protein annotations remains in active use by the community. Check it out [here](https://academic.oup.com/nar/article/53/D1/D966/7905300).
+- I completed my PhD at the Spanish National Cancer Research Centre (CNIO) within the Bioinformatics Unit.
+- I designed and implemented from scratch the first [Machine Learning in Healthcare course](https://www.notion.so/fpozoc/Machine-Learning-in-Healthcare-cddc40ff349744a6b4b992b3fe4435a3?source=copy_link) ever taught at a Spanish university in 2021 at Universidad Carlos III de Madrid.
+- Between 2022 and 2025, I have led a project under the EIC Accelerator framework focused on AI algorithms-driven arrhythmia prediction. Some info [here](https://www.elespanol.com/invertia/disruptores/ecosistema-startup/startups/20250220/herramienta-combina-ia-realidades-inmersivas-mostrar-tiempo-real-actividad-electrica-corazon/925407607_0.html).
+- In 2024, I was appointed by the Spanish Ministry of Defense to represent Spain at NATO, specializing in Explainable AI for complex autonomous systems.
+- I have served as a lecturer in AI, bioinformatics, and computational methods at UCM, U. Francisco de Vitoria, UC3M, Universidad Europea, and U. Camilo José Cela.
 
 <!--- Some extra details are filled in my [CV](link) --->
