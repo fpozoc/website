@@ -21,11 +21,10 @@ organizations:
 bio: My research interests include innovation, bioinformatics, machine learning, startups, leadership.
 
 interests:
+- Artificial Intelligence
+- Strategic Leadership
 - Innovation
 - Bioinformatics
-- Machine Learning
-- Startups
-- Leadership
 
 education:
   courses:
