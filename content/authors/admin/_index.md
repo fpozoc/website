@@ -80,13 +80,14 @@ user_groups:
 - Visitors
 ---
 
-If you are looking for a summary of my professional journey beyond the links on the left (LinkedIn, Google Scholar or GitHub, maybe), here are the highlights:
+If you are looking for a summary of my professional journey beyond the links around (LinkedIn, Google Scholar or GitHub, maybe), here are the highlights:
 
 - Since 2018, I have been contributing to the annotation of the human genome in collaboration with institutions like MIT, Stanford University, King's College or Yale University. My AI model for predicting functional protein annotations remains in active use by the community. Check it out [here](https://academic.oup.com/nar/article/53/D1/D966/7905300).
 - I completed my PhD at the Spanish National Cancer Research Centre (CNIO) within the Bioinformatics Unit.
 - I designed and implemented from scratch the first [Machine Learning in Healthcare course](https://www.notion.so/fpozoc/Machine-Learning-in-Healthcare-cddc40ff349744a6b4b992b3fe4435a3?source=copy_link) ever taught at a Spanish university in 2021 at Universidad Carlos III de Madrid.
 - Between 2022 and 2025, I have led a project under the EIC Accelerator framework focused on AI algorithms-driven arrhythmia prediction. Some info [here](https://www.elespanol.com/invertia/disruptores/ecosistema-startup/startups/20250220/herramienta-combina-ia-realidades-inmersivas-mostrar-tiempo-real-actividad-electrica-corazon/925407607_0.html).
 - In 2024, I was appointed by the Spanish Ministry of Defense to represent Spain at NATO, specializing in Explainable AI for complex autonomous systems.
+- I have driven clinical research in precision oncology, specifically leveraging Big Data to identify biomarkers that predict therapeutic efficacy in non-small cell lung cancer (NSCLC) patients.
 - I have served as a lecturer in AI, bioinformatics, and computational methods at UCM, U. Francisco de Vitoria, UC3M, Universidad Europea, and U. Camilo José Cela.
 
 <!--- Some extra details are filled in my [CV](link) --->
